@@ -21,7 +21,7 @@ jobs:
       - run: nix flake check -L
 
   # The example fleet as `nix flake init -t` hands it out: with its own
-  # flake.lock, so against the published v2 rather than this checkout (the
+  # flake.lock, so against the published main rather than this checkout (the
   # flake-check job covers that through the `example-*` checks).
   example:
     strategy:

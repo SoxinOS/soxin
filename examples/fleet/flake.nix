@@ -8,7 +8,7 @@
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     soxin = {
-      url = "github:SoxinOS/soxin/v2";
+      url = "github:SoxinOS/soxin";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

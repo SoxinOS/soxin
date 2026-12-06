@@ -168,7 +168,7 @@ shell with `inputsFrom = [ config.pre-commit.devShell ]`.
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     soxin = {
-      url = "github:SoxinOS/soxin/v2";
+      url = "github:SoxinOS/soxin";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -201,7 +201,7 @@ same options under `fleet`. That module imports Clan's flake-parts module
 itself, so a fleet does not import Clan's as well. Clan follows Soxin's
 nixpkgs, which a fleet points at its own pin with `follows`.
 
-`nix flake init -t github:SoxinOS/soxin/v2` copies the [example
+`nix flake init -t github:SoxinOS/soxin` copies the [example
 fleet](examples/fleet): one NixOS, one nix-darwin and one standalone
 home-manager host, all made up.
 
@@ -230,7 +230,7 @@ home-manager host, all made up.
 
 ## Parity
 
-`soxin-parity` (`nix run github:SoxinOS/soxin/v2#parity`) proves that a
+`soxin-parity` (`nix run github:SoxinOS/soxin#parity`) proves that a
 fleet builds the same after a change of framework, or any other refactoring:
 it evaluates each host's derivation in a baseline flake and in a target
 flake, runs [nix-diff](https://github.com/Gabriella439/nix-diff) on the pair
@@ -239,7 +239,7 @@ a source, the builder) while skipping what merely follows from a changed
 store path. Nothing is built, so a Mac can compare Linux hosts.
 
 ```sh
-nix run github:SoxinOS/soxin/v2#parity -- \
+nix run github:SoxinOS/soxin#parity -- \
   --baseline github:me/my-fleet/<old-rev> --target . \
   --hosts example-server,example-laptop \
   --accepted ./parity-accepted.toml

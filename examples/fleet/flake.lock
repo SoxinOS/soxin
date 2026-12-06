@@ -292,7 +292,6 @@
       },
       "original": {
         "owner": "SoxinOS",
-        "ref": "v2",
         "repo": "soxin",
         "type": "github"
       }

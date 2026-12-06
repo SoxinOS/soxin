@@ -14,6 +14,8 @@ This file records the decisions taken while building v2 and why.
 
 ## Scope of the v2 branch
 
+- **v2 is now `main`.** It was developed on a `v2` branch and replaced v1 on
+  `main` once every fleet ran on it; v1's last state lives on the `v1` branch.
 - **v2 is branched from `main`, and v1 stays there untouched.** The worktree's
   own branch carried one extra v1 fix that is not on `main`; v2 starts from
   `main` as asked.
@@ -213,8 +215,8 @@ This file records the decisions taken while building v2 and why.
   checks import `fleet.nix` and evaluate it with Soxin's own inputs, with
   Soxin itself as `soxin` and Soxin's nixpkgs standing in for unstable (no
   second nixpkgs to fetch). Every example check appears as `example-<check>`.
-- **The example carries a `flake.lock`** that locks the published v2, so
-  `nix flake init -t github:SoxinOS/soxin/v2` gives a fleet that evaluates as
+- **The example carries a `flake.lock`** that locks the published Soxin, so
+  `nix flake init -t github:SoxinOS/soxin` gives a fleet that evaluates as
   it is. The `example` job in `check.yml` runs `nix flake check` on the
   example with that lock, on Linux and macOS, so the template is checked
   against the published framework and not only against this checkout.
