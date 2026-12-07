@@ -191,8 +191,8 @@ This file records the decisions taken while building v2 and why.
   and `aarch64-darwin`. `x86_64-darwin` is left out as nixpkgs is phasing it
   out; a fleet can still pass `systems`, and a host's own system is always
   supported regardless.
-- **Pinned to the 26.05 releases** (nixpkgs `nixos-26.05`, home-manager
-  `release-26.05`, nix-darwin `nix-darwin-26.05`), with sops-nix,
+- **Pinned to the 26.11 releases** (nixpkgs `nixos-26.11`, home-manager
+  `release-26.11`, nix-darwin `nix-darwin-26.11`), with sops-nix,
   flake-parts and Clan following Soxin's nixpkgs, and Clan following Soxin's
   flake-parts, nix-darwin and sops-nix.
 - **Not carried over from v1:** NUR in every channel (a fleet adds it as an

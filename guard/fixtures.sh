@@ -20,7 +20,7 @@ base() {
   echo '{ kind = "nixos"; system = "x86_64-linux"; }' >"$dir/examples/fleet/hosts/example-host/host.nix"
   cat >"$dir/flake.nix" <<'NIX'
 {
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   inputs.tools.url = "git+https://codeberg.org/example/tools";
   outputs = _: { };
 }
@@ -30,7 +30,7 @@ NIX
   "nodes": {
     "nixpkgs": {
       "locked": { "owner": "NixOS", "repo": "nixpkgs", "rev": "0000000000000000000000000000000000000000", "type": "github" },
-      "original": { "owner": "NixOS", "ref": "nixos-26.05", "repo": "nixpkgs", "type": "github" }
+      "original": { "owner": "NixOS", "ref": "nixos-26.11", "repo": "nixpkgs", "type": "github" }
     },
     "tools": {
       "locked": { "rev": "0000000000000000000000000000000000000000", "type": "git", "url": "https://codeberg.org/example/tools" },
